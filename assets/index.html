@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@400;500&family=Syne:wght@400;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="cur"></div>
+  <div id="cur-ring"></div>
+
+  <nav id="nav" class="fixed w-full z-50 top-0">
+    <div class="max-w-7xl mx-auto px-8 py-5 flex justify-between items-center">
+      <a href="#home" class="fd text-xl tracking-widest text-white/50 hover:text-white transition-colors duration-300">
+        Bilqis Tsabitah<span class="text-purple-500"> Salsabilla</span>
+      </a>
+      <div class="hidden md:flex items-center gap-10">
+        <a href="#home" class="nl">Home</a>
+        <a href="#services" class="nl">Services</a>
+        <a href="#technical-skills" class="nl">Skills</a>
+        <a href="#project" class="nl">Work</a>
+        <a href="#contact" class="nl">Contact</a>
+      </div>
+      <a href="#contact"
+        class="hidden md:block fm text-xs tracking-widest uppercase border border-purple-500/30 px-5 py-2 text-purple-400 hover:border-purple-400 hover:text-purple-300 transition-all duration-300">
+        Hire Me
+      </a>
+    </div>
+    <div class="dv opacity-30"></div>
+  </nav>
+
+  <section id="home" class="min-h-screen flex items-center relative overflow-hidden px-8 pt-24">
+    <div class="grid-bg"></div>
+    <div class="ra w-[700px] h-[600px] top-[-100px] right-[-150px] opacity-60"></div>
+    <div class="ra w-[400px] h-[400px] bottom-0 left-[-100px] opacity-40"></div>
+    <div class="max-w-7xl mx-auto w-full grid md:grid-cols-5 gap-16 items-center relative z-10">
+      <div class="md:col-span-3">
+        <p class="sl afu mb-6">✦ UI/UX Designer & Developer</p>
+        <h1 class="fd text-7xl md:text-8xl font-light leading-[0.92] mb-8 afu1">
+          Creating<br />
+          <em class="gt font-light">Digital</em><br />
+          Experiences
+        </h1>
+        <p class="text-gray-500 text-base leading-relaxed max-w-md afu2 mb-10">
+          Siswi SMK Negeri 4 Malang - Jurusan Rekayasa Perangkat Lunak, dengan
+          keterampilan dalam desain UI/UX dan Front-End. Memiliki pengalaman
+          membuat website dan aplikasi.
+        </p>
+        <div class="flex items-center gap-6 afu3">
+          <a href="#project" class="btn"><span>View Work</span></a>
+          <a href="#contact"
+            class="fm text-xs tracking-widest uppercase text-gray-500 hover:text-purple-400 transition-colors flex items-center gap-2">
+            Get in touch <span class="text-purple-500">→</span>
+          </a>
+        </div>
+        <div class="flex gap-12 mt-14 pt-10 border-t border-white/5 afu3">
+          <div>
+            <p class="fd text-4xl font-light text-white">5</p>
+            <p class="fm text-xs text-gray-600 tracking-widest uppercase mt-1">Projects</p>
+          </div>
+          <div>
+            <p class="fd text-4xl font-light text-white">1<span class="text-purple-500">+</span></p>
+            <p class="fm text-xs text-gray-600 tracking-widest uppercase mt-1">Years</p>
+          </div>
+          <div>
+            <p class="fd text-4xl font-light text-white">10</p>
+            <p class="fm text-xs text-gray-600 tracking-widest uppercase mt-1">Tech Stack</p>
+          </div>
+        </div>
+      </div>
+      <div class="md:col-span-2 flex justify-center md:justify-end afu2">
+        <div class="relative afl">
+          <div class="absolute inset-[-28px] border border-purple-500/10 rounded-full asp1"></div>
+          <div class="absolute inset-[-50px] border border-purple-500/[.06] rounded-full asp2"></div>
+          <div class="pb relative z-10">
+            <img src="profile.jpg" alt="Bilqis" class="object-cover block"
+              style="width:272px; height:272px; border-radius:50%;">
+          </div>
+          <div class="absolute -bottom-4 -left-8 bg-[#0d0d0d] border border-purple-500/25 px-5 py-3 rounded z-20">
+            <p class="fm text-xs text-purple-400 tracking-wider">Available for work</p>
+            <div class="flex items-center gap-2 mt-1">
+              <div class="w-2 h-2 bg-green-400 rounded-full adp"></div>
+              <p class="fm text-xs text-gray-500">Online</p>
+            </div>
+          </div>
+          <div class="absolute -top-3 -right-8 bg-[#0d0d0d] border border-white/8 px-4 py-2.5 rounded z-20">
+            <p class="fm text-xs text-gray-600">Full Stack</p>
+            <p class="fm text-xs text-purple-400 font-medium">Developer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2">
+      <p class="fm text-xs text-gray-700 tracking-widest uppercase">Scroll</p>
+      <div class="w-px h-12 bg-gradient-to-b from-purple-500/50 to-transparent"></div>
+    </div>
+  </section>
+
+  <section id="services" class="py-32 px-8">
+    <div class="dv mb-32"></div>
+    <div class="max-w-7xl mx-auto grid md:grid-cols-5 gap-16 items-start">
+      <div class="md:col-span-2">
+        <p class="sl mb-6">✦ What I Do</p>
+        <h2 class="fd text-6xl font-light leading-tight">Services &<br /><em>Expertise</em></h2>
+        <p class="text-gray-600 text-sm leading-relaxed mt-6 max-w-xs">Layanan desain dan pengembangan digital dari
+          konsep hingga produk siap pakai.</p>
+      </div>
+      <div class="md:col-span-3 space-y-4">
+        <div class="card rounded-2xl p-8 flex gap-6">
+          <div
+            class="w-10 h-10 border border-purple-500/30 rounded-lg flex-shrink-0 flex items-center justify-center text-purple-400 text-lg">
+            ⬡</div>
+          <div>
+            <h3 class="font-semibold text-white mb-2 text-lg">Pengembangan Web</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Membangun website modern, responsif, dan performa tinggi
+              menggunakan teknologi terkini untuk kebutuhan bisnis Anda.</p>
+          </div>
+        </div>
+        <div class="card rounded-2xl p-8 flex gap-6">
+          <div
+            class="w-10 h-10 border border-pink-500/30 rounded-lg flex-shrink-0 flex items-center justify-center text-pink-400 text-lg">
+            ◈</div>
+          <div>
+            <h3 class="font-semibold text-white mb-2 text-lg">Desain UI/UX</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Merancang antarmuka yang intuitif, estetik, dan berfokus
+              pada pengalaman pengguna yang optimal menggunakan Figma.</p>
+          </div>
+        </div>
+        <div class="card rounded-2xl p-8 flex gap-6">
+          <div
+            class="w-10 h-10 border border-amber-500/30 rounded-lg flex-shrink-0 flex items-center justify-center text-amber-400 text-lg">
+            ◇</div>
+          <div>
+            <h3 class="font-semibold text-white mb-2 text-lg">Aplikasi Development</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Mengembangkan aplikasi mobile dan web dengan Flutter dan
+              PHP yang fungsional dan performa terbaik.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="technical-skills" class="py-32 px-8 relative">
+    <div class="ra w-[700px] h-[500px] top-0 left-1/2 -translate-x-1/2 opacity-30 pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto relative z-10">
+      <div class="text-center mb-20">
+        <p class="sl mb-6 block">✦ Tech Stack</p>
+        <h2 class="fd text-6xl font-light">Technical <em>Skills</em></h2>
+      </div>
+      <div class="dv mb-16"></div>
+      <div class="grid md:grid-cols-3 gap-px rounded-2xl overflow-hidden" style="background: rgba(255,255,255,.04);">
+        <div class="bg-[#0a0a0a] p-10 hover:bg-[#0e0e0e] transition-colors duration-400">
+          <p class="fm text-xs text-gray-600 tracking-widest uppercase mb-7">01 / Frontend</p>
+          <div class="space-y-5">
+            <div>
+              <div class="flex justify-between mb-2"><span class="text-white text-sm">HTML & CSS</span><span
+                  class="fm text-xs text-purple-400">95%</span></div>
+              <div class="bar">
+                <div class="bf bg-purple-500" style="width:95%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2"><span class="text-white text-sm">Bootstrap</span><span
+                  class="fm text-xs text-purple-400">95%</span></div>
+              <div class="bar">
+                <div class="bf bg-purple-500" style="width:95%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2"><span class="text-white text-sm">JavaScript</span><span
+                  class="fm text-xs text-purple-400">80%</span></div>
+              <div class="bar">
+                <div class="bf bg-purple-500" style="width:80%"></div>
+              </div>
+            </div>
+            <div class="flex justify-between mb-2"><span class="text-white text-sm">Dart</span><span
+                class="fm text-xs text-purple-400">85%</span></div>
+            <div class="bar">
+              <div class="bf bg-purple-500" style="width:85%"></div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-[#0a0a0a] p-10 hover:bg-[#0e0e0e] transition-colors duration-400"
+          style="border-left:1px solid rgba(255,255,255,.04); border-right:1px solid rgba(255,255,255,.04);">
+          <p class="fm text-xs text-gray-600 tracking-widest uppercase mb-7">02 / Backend</p>
+          <div class="space-y-5">
+            <div>
+              <div class="flex justify-between mb-2"><span class="text-white text-sm">Laravel</span><span
+                  class="fm text-xs text-pink-400">80%</span></div>
+              <div class="bar">
+                <div class="bf bg-pink-500" style="width:80%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2"><span class="text-white text-sm">PHP</span><span
+                  class="fm text-xs text-pink-400">85%</span></div>
+              <div class="bar">
+                <div class="bf bg-pink-500" style="width:90%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2"><span class="text-white text-sm">MySQL</span><span
+                  class="fm text-xs text-pink-400">85%</span></div>
+              <div class="bar">
+                <div class="bf bg-pink-500" style="width:85%"></div>
+              </div>
+            </div>
+            <div class="flex justify-between mb-2"><span class="text-white text-sm">Code Igniter</span><span
+                class="fm text-xs text-pink-400">80%</span></div>
+            <div class="bar">
+              <div class="bf bg-pink-500" style="width:80%"></div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-[#0a0a0a] p-10 hover:bg-[#0e0e0e] transition-colors duration-400">
+          <p class="fm text-xs text-gray-600 tracking-widest uppercase mb-7">03 / UI/UX Design</p>
+          <div class="space-y-5">
+            <div>
+              <div class="flex justify-between mb-2"><span class="text-white text-sm">Figma</span><span
+                  class="fm text-xs text-amber-400">95%</span></div>
+              <div class="bar">
+                <div class="bf bg-amber-400" style="width:95%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2"><span class="text-white text-sm">Framer</span><span
+                  class="fm text-xs text-amber-400">70%</span></div>
+              <div class="bar">
+                <div class="bf bg-amber-400" style="width:70%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-wrap justify-center gap-3 mt-12">
+        <span class="tb">HTML</span><span class="tb">CSS</span><span class="tb">JavaScript</span>
+        <span class="tb">Bootstrap</span><span class="tb">Laravel</span><span class="tb">PHP</span>
+        <span class="tb">Flutter</span><span class="tb">Figma</span><span class="tb">MySQL</span>
+        <span class="tb">CodeIgniter</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="py-32 px-8">
+    <div class="dv mb-32"></div>
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-20">
+        <p class="sl mb-6 block">✦ Capabilities</p>
+        <h2 class="fd text-6xl font-light">Hard & Soft <em>Skills</em></h2>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="card rounded-2xl p-12">
+          <div class="flex items-center gap-4 mb-10">
+            <div
+              class="w-8 h-8 bg-purple-500/10 border border-purple-500/30 rounded flex items-center justify-center text-purple-400 text-sm">
+              ⬡</div>
+            <h3 class="font-semibold text-white text-xl">Hard Skills</h3>
+          </div>
+          <div class="space-y-8">
+            <div class="flex gap-4 pb-8 border-b border-white/5">
+              <span class="sn">01</span>
+              <div>
+                <h4 class="font-semibold text-white mb-1">Desain UI/UX</h4>
+                <p class="text-gray-500 text-sm leading-relaxed">Merancang antarmuka yang user-friendly dan estetik
+                  menggunakan Figma, dari wireframe hingga prototype.</p>
+              </div>
+            </div>
+            <div class="flex gap-4 pb-8 border-b border-white/5">
+              <span class="sn">02</span>
+              <div>
+                <h4 class="font-semibold text-white mb-1">Front-end Development</h4>
+                <p class="text-gray-500 text-sm leading-relaxed">Mengimplementasikan tampilan website responsif dan
+                  modern yang pixel-perfect dari desain.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <span class="sn">03</span>
+              <div>
+                <h4 class="font-semibold text-white mb-1">Web & App Development</h4>
+                <p class="text-gray-500 text-sm leading-relaxed">Membangun website dan aplikasi yang handal, skalabel,
+                  dan efisien dari backend hingga frontend.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card rounded-2xl p-12">
+          <div class="flex items-center gap-4 mb-10">
+            <div
+              class="w-8 h-8 bg-pink-500/10 border border-pink-500/30 rounded flex items-center justify-center text-pink-400 text-sm">
+              ◈</div>
+            <h3 class="font-semibold text-white text-xl">Soft Skills</h3>
+          </div>
+          <div class="space-y-8">
+            <div class="flex gap-4 pb-8 border-b border-white/5">
+              <span class="sn" style="color:#ec4899">01</span>
+              <div>
+                <h4 class="font-semibold text-white mb-1">Kerja Tim & Mandiri</h4>
+                <p class="text-gray-500 text-sm leading-relaxed">Fleksibel bekerja secara individu maupun berkolaborasi
+                  dalam tim untuk menghasilkan output terbaik.</p>
+              </div>
+            </div>
+            <div class="flex gap-4 pb-8 border-b border-white/5">
+              <span class="sn" style="color:#ec4899">02</span>
+              <div>
+                <h4 class="font-semibold text-white mb-1">Komunikasi Efektif</h4>
+                <p class="text-gray-500 text-sm leading-relaxed">Menyampaikan ide secara jelas dan mendengarkan feedback
+                  untuk mencapai hasil yang sesuai kebutuhan.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <span class="sn" style="color:#ec4899">03</span>
+              <div>
+                <h4 class="font-semibold text-white mb-1">Disiplin & Bertanggung Jawab</h4>
+                <p class="text-gray-500 text-sm leading-relaxed">Menyelesaikan setiap tugas tepat waktu dengan standar
+                  kualitas yang tinggi dan konsisten.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="project" class="py-32 px-8 relative" style="background:#060606;">
+    <div class="ra w-[500px] h-[500px] bottom-0 right-0 opacity-40 pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto relative z-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8">
+        <div>
+          <p class="sl mb-6 block">✦ Selected Work</p>
+          <h2 class="fd text-6xl font-light leading-tight">Featured<br /><em>Projects</em></h2>
+        </div>
+        <p class="text-gray-600 text-sm max-w-xs leading-relaxed">Koleksi project terpilih yang menunjukkan kemampuan
+          desain dan pengembangan.</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="card project-card rounded-2xl p-8 flex flex-col min-h-[380px]">
+          <div class="pnum">01</div>
+          <div class="flex items-center justify-between mb-6">
+            <span class="fm text-xs text-purple-400 tracking-wider uppercase">PJBL</span>
+            <div class="w-2 h-2 bg-purple-500 rounded-full adp"></div>
+          </div>
+          <h3 class="font-semibold text-white text-xl mb-3">Website LenteraCam</h3>
+          <p class="text-gray-500 text-sm leading-relaxed flex-1 mb-6">Platform rental kamera & lensa — katalog, cek
+            ketersediaan, dan pemesanan online yang seamless.</p>
+          <div class="flex items-center justify-between pt-4 border-t border-white/5">
+            <div class="flex flex-wrap gap-2"><span class="stag">Laravel</span><span class="stag">Figma</span></div>
+            <span class="fm text-xs text-gray-700">2025</span>
+          </div>
+          <div class="mt-4 pt-4 border-t border-white/5">
+            <a href="https://github.com/tsbasalsabilla-droid/LenteraCam" target="_blank"
+              class="text-purple-400 hover:text-purple-300 text-sm fm transition-colors flex items-center gap-2">
+              View on GitHub <span>→</span>
+            </a>
+          </div>
+        </div>
+        <div class="card project-card rounded-2xl p-8 flex flex-col min-h-[380px]">
+          <div class="pnum">02</div>
+          <div class="flex items-center justify-between mb-6">
+            <span class="fm text-xs text-green-400 tracking-wider uppercase">PJBL</span>
+            <div class="w-2 h-2 bg-green-500 rounded-full adp"></div>
+          </div>
+          <h3 class="font-semibold text-white text-xl mb-3">Website SMPN 24 Malang</h3>
+          <p class="text-gray-500 text-sm leading-relaxed flex-1 mb-6">Website informasi sekolah yang terstruktur,
+            informatif, dan nyaman digunakan oleh seluruh warga sekolah.</p>
+          <div class="flex items-center justify-between pt-4 border-t border-white/5">
+            <div class="flex flex-wrap gap-2"><span class="stag">HTML</span><span class="stag">Bootstrap</span><span
+                class="stag">Figma</span></div>
+            <span class="fm text-xs text-gray-700">2024–25</span>
+          </div>
+          <div class="mt-4 pt-4 border-t border-white/5">
+            <a href="#" target="_blank"
+              class="text-purple-400 hover:text-purple-300 text-sm fm transition-colors flex items-center gap-2">
+              View on GitHub <span>→</span>
+            </a>
+          </div>
+        </div>
+        <div class="card project-card rounded-2xl p-8 flex flex-col min-h-[380px]">
+          <div class="pnum">03</div>
+          <div class="flex items-center justify-between mb-6">
+            <span class="fm text-xs text-orange-400 tracking-wider uppercase">Tugas</span>
+            <div class="w-2 h-2 bg-orange-400 rounded-full adp"></div>
+          </div>
+          <h3 class="font-semibold text-white text-xl mb-3">Resep Dessert App</h3>
+          <p class="text-gray-500 text-sm leading-relaxed flex-1 mb-6">Aplikasi mobile resep dessert lengkap dengan
+            berbagai kategori, built menggunakan Flutter.</p>
+          <div class="flex items-center justify-between pt-4 border-t border-white/5">
+            <div class="flex flex-wrap gap-2"><span class="stag">Flutter</span><span class="stag">Figma</span></div>
+            <span class="fm text-xs text-gray-700">2025</span>
+          </div>
+          <div class="mt-4 pt-4 border-t border-white/5">
+            <a href="#" target="_blank"
+              class="text-purple-400 hover:text-purple-300 text-sm fm transition-colors flex items-center gap-2">
+              View on GitHub <span>→</span>
+            </a>
+          </div>
+        </div>
+        <div class="card project-card rounded-2xl p-8 flex flex-col min-h-[380px]">
+          <div class="pnum">04</div>
+          <div class="flex items-center justify-between mb-6">
+            <span class="fm text-xs text-blue-400 tracking-wider uppercase">PKL</span>
+            <div class="w-2 h-2 bg-blue-400 rounded-full adp"></div>
+          </div>
+          <h3 class="font-semibold text-white text-xl mb-3">Web Inventaris</h3>
+          <p class="text-gray-500 text-sm leading-relaxed flex-1 mb-6">Sistem manajemen inventaris — kelola barang,
+            stok, dan laporan keuangan dengan dashboard interaktif.</p>
+          <div class="flex items-center justify-between pt-4 border-t border-white/5">
+            <div class="flex flex-wrap gap-2"><span class="stag">CodeIgniter</span><span class="stag">MySQL</span></div>
+            <span class="fm text-xs text-gray-700">2026</span>
+          </div>
+          <div class="mt-4 pt-4 border-t border-white/5">
+            <a href="#" target="_blank"
+              class="text-purple-400 hover:text-purple-300 text-sm fm transition-colors flex items-center gap-2">
+              View on GitHub <span>→</span>
+            </a>
+          </div>
+        </div>
+        <div class="card project-card rounded-2xl p-8 flex flex-col min-h-[380px]">
+          <div class="pnum">05</div>
+          <div class="flex items-center justify-between mb-6">
+            <span class="fm text-xs text-pink-400 tracking-wider uppercase">UI/UX</span>
+            <div class="w-2 h-2 bg-pink-400 rounded-full adp"></div>
+          </div>
+          <h3 class="font-semibold text-white text-xl mb-3">Portfolio Design</h3>
+          <p class="text-gray-500 text-sm leading-relaxed flex-1 mb-6">Desain UI/UX untuk website portofolio personal —
+            modern, smooth, dengan user experience optimal.</p>
+          <div class="flex items-center justify-between pt-4 border-t border-white/5">
+            <div class="flex flex-wrap gap-2"><span class="stag">Framer</span></div>
+            <span class="fm text-xs text-gray-700">2025</span>
+          </div>
+          <div class="mt-4 pt-4 border-t border-white/5">
+            <a href="#" target="_blank"
+              class="text-purple-400 hover:text-purple-300 text-sm fm transition-colors flex items-center gap-2">
+              View on GitHub <span>→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-32 px-8 relative overflow-hidden">
+    <div class="ra w-[600px] h-[600px] -bottom-48 left-1/2 -translate-x-1/2 opacity-50 pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto relative z-10">
+      <div class="text-center mb-20">
+        <p class="sl mb-6 block">✦ Get In Touch</p>
+        <h2 class="fd text-6xl md:text-8xl font-light leading-tight">
+          Let's Work<br /><em class="gt">Together</em>
+        </h2>
+        <p class="text-gray-500 text-base mt-8 max-w-md mx-auto leading-relaxed">
+          Punya proyek atau ide menarik? Saya selalu terbuka untuk kolaborasi dan peluang baru.
+        </p>
+      </div>
+      <div class="grid md:grid-cols-4 gap-4 mb-12">
+        <div class="card rounded-2xl p-8 text-center group">
+          <div
+            class="w-10 h-10 border border-purple-500/20 rounded-lg mx-auto mb-4 flex items-center justify-center text-purple-400 group-hover:border-purple-500/50 transition-colors">
+            @</div>
+          <p class="fm text-xs text-gray-600 tracking-widest uppercase mb-2">Email</p>
+          <p class="text-gray-300 text-sm">tsbasalsabilla<br />@gmail.com</p>
+        </div>
+        <div class="card rounded-2xl p-8 text-center group">
+          <div
+            class="w-10 h-10 border border-pink-500/20 rounded-lg mx-auto mb-4 flex items-center justify-center text-pink-400 group-hover:border-pink-500/50 transition-colors">
+            ◈</div>
+          <p class="fm text-xs text-gray-600 tracking-widest uppercase mb-2">Instagram</p>
+          <p class="text-gray-300 text-sm">@llvyba</p>
+        </div>
+        <div class="card rounded-2xl p-8 text-center group">
+          <div
+            class="w-10 h-10 border border-amber-500/20 rounded-lg mx-auto mb-4 flex items-center justify-center text-amber-400 group-hover:border-amber-500/50 transition-colors">
+            ♪</div>
+          <p class="fm text-xs text-gray-600 tracking-widest uppercase mb-2">TikTok</p>
+          <p class="text-gray-300 text-sm">@auroraellee</p>
+        </div>
+        <div class="card rounded-2xl p-8 text-center group">
+          <div
+            class="w-10 h-10 border border-green-500/20 rounded-lg mx-auto mb-4 flex items-center justify-center text-green-400 group-hover:border-green-500/50 transition-colors">
+            ✆</div>
+          <p class="fm text-xs text-gray-600 tracking-widest uppercase mb-2">WhatsApp</p>
+          <p class="text-gray-300 text-sm">0895337257191</p>
+        </div>
+      </div>
+      <div class="text-center">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=tsbasalsabilla@gmail.com" target="_blank" class="btn">
+          <span>Send a Message</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-white/5 py-10 px-8">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+      <div class="flex items-center gap-4">
+        <span class="fd text-lg text-white/40">Bilqis Tsabitah <span class="text-purple-500"> Salsabilla</span></span>
+        <span class="text-gray-700 text-xs fm">© 2026 All rights reserved</span>
+      </div>
+      <div class="flex items-center gap-8">
+        <a href="https://www.instagram.com/llvyba?igsh=c3hrN2ZxaXByYjZx" class="nl">Instagram</a>
+        <a href="https://wa.me/qr/6NKXGD32RXEHO1" class="nl">WhatsApp</a>
+        <a href="https://www.tiktok.com/@auroraellee?_r=1&_t=ZS-94EdvbbLaRo" class="nl">TikTok</a>
+        <a href="https://github.com/tsbasalsabilla-droid" class="nl">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="github.js"></script>
+</body>
+
+</html>
